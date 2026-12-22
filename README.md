@@ -1,6 +1,8 @@
 # hiwgnz
 Microsite for the History of the Imperium Working Group New Zealand that supported Traveller.
 
+https://fspacerpg.github.io/hiwgnz/
+
 The HIWGNZ logo on this site is copyright FSpace Publications. All Rights Reserved.
 
 FED RPG and FSpaceRPG are trademarks of Martin Rait. All Rights Reserved.
